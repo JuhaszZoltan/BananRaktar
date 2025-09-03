@@ -1,0 +1,30 @@
+Központi Raktár;Cavendish;120;2025-08-01
+Központi Raktár;Lady Finger;80;2025-08-02
+Központi Raktár;Red Banana;60;2025-08-05
+Központi Raktár;Burro;150;2025-08-07
+Központi Raktár;Plantain;200;2025-08-10
+Keleti Raktár;Cavendish;100;2025-08-03
+Keleti Raktár;Lady Finger;50;2025-08-04
+Keleti Raktár;Red Banana;90;2025-08-06
+Keleti Raktár;Burro;70;2025-08-09
+Keleti Raktár;Plantain;120;2025-08-11
+Nyugati Raktár;Cavendish;200;2025-08-01
+Nyugati Raktár;Lady Finger;110;2025-08-02
+Nyugati Raktár;Red Banana;130;2025-08-05
+Nyugati Raktár;Burro;90;2025-08-08
+Nyugati Raktár;Plantain;140;2025-08-10
+Déli Raktár;Cavendish;150;2025-08-02
+Déli Raktár;Lady Finger;70;2025-08-04
+Déli Raktár;Red Banana;100;2025-08-06
+Déli Raktár;Burro;80;2025-08-09
+Déli Raktár;Plantain;160;2025-08-11
+Központi Raktár;Cavendish;90;2025-08-12
+Keleti Raktár;Red Banana;75;2025-08-13
+Nyugati Raktár;Plantain;180;2025-08-14
+Déli Raktár;Lady Finger;65;2025-08-15
+Központi Raktár;Burro;110;2025-08-16
+Keleti Raktár;Cavendish;95;2025-08-17
+Nyugati Raktár;Lady Finger;120;2025-08-18
+Déli Raktár;Red Banana;85;2025-08-19
+Központi Raktár;Plantain;210;2025-08-20
+Keleti Raktár;Burro;60;2025-08-21

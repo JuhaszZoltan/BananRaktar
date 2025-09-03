@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BananRaktarCLI", "BananRaktarCLI\BananRaktarCLI.csproj", "{A5050F69-C94B-4CE3-9F58-B5B6468B36B2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BananRaktarGUI", "BananRaktarGUI\BananRaktarGUI.csproj", "{B70875B7-3CCC-4828-8D4E-D844AA166B76}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5050F69-C94B-4CE3-9F58-B5B6468B36B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5050F69-C94B-4CE3-9F58-B5B6468B36B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5050F69-C94B-4CE3-9F58-B5B6468B36B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5050F69-C94B-4CE3-9F58-B5B6468B36B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B70875B7-3CCC-4828-8D4E-D844AA166B76}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B70875B7-3CCC-4828-8D4E-D844AA166B76}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B70875B7-3CCC-4828-8D4E-D844AA166B76}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B70875B7-3CCC-4828-8D4E-D844AA166B76}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {79C41989-1AF9-4A23-80CD-799F0CF997FA}
+	EndGlobalSection
+EndGlobal
